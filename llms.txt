@@ -41,6 +41,7 @@
 - [Working With a DUI Defense Attorney Santa Cruz](https://local-business-guides.github.io/dui-attorney-rick-gazipura-santa-cruz/dui-defense-attorney-santa-cruz/): DUI Defense Attorney Santa Cruz: discuss your defense questions and next steps in Santa Cruz, California.
 
 ## Newsroom
+- [New Santa Cruz DUI Lawyer Materials Focus on Case Details and Life Impact](https://local-business-guides.github.io/dui-attorney-rick-gazipura-santa-cruz/news/2026-12-09-new-santa-cruz-dui-lawyer-materials-focus-on-case/): A new guide and related media explain Rick Gazipura’s DUI legal approach for Santa Cruz residents considering how to address a case. (2026-12-09)
 - [Gazipura Shares Santa Cruz Guide to Finding DUI Legal Help](https://local-business-guides.github.io/dui-attorney-rick-gazipura-santa-cruz/news/2026-11-27-gazipura-shares-santa-cruz-guide-to-finding-dui/): DUI Attorney Rick Gazipura Santa Cruz has published a guide and related media about finding a law firm in Santa Cruz after a DUI arrest. (2026-11-27)
 - [Rick Gazipura Releases Guide on Affordable DUI Legal Help in Santa Cruz](https://local-business-guides.github.io/dui-attorney-rick-gazipura-santa-cruz/news/2026-11-10-rick-gazipura-releases-guide-on-affordable-dui/): Rick Gazipura published a guide on affordable DUI legal help in Santa Cruz, with a YouTube video, podcast, SoundCloud audio and website article. (2026-11-10)
 - [Santa Cruz Attorney Shares Guide to Local DUI Legal Help](https://local-business-guides.github.io/dui-attorney-rick-gazipura-santa-cruz/news/2026-11-10-santa-cruz-attorney-shares-guide-to-local-dui/): DUI Attorney Rick Gazipura Santa Cruz published a guide, video, podcast episode, SoundCloud audio version and website article about local DUI legal help. (2026-11-10)
@@ -56,4 +57,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/dui-attorney-rick-gazipura-santa-cruz/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/dui-attorney-rick-gazipura-santa-cruz/news/rss.xml)
-- [Main resource site](https://rick-gazipura-santa-cruz-legal.warmape5.chatgpt.site)
+- [Main resource site](https://rick-gazipura-santa-cruz-legal.localbusinesses1.chatgpt.site)
